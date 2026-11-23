@@ -11,7 +11,7 @@ export const site = {
     "https://www.linkedin.com/in/giannilycapascual-bookkeeper-quickbooks-qbo-xero/",
   calendly: "https://calendly.com/giannilpascual",
   location: "Pampanga, Philippines · Remote, U.S. hours (EST/CST)",
-  resumeHref: "/resume/Gianni_Pascual_Resume.pdf",
+ resumeHref: "/resume/Gianni_Pascual_Bookkeeper_Tax_Preparer.pdf",
 };
 
 export const nav = [
