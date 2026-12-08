@@ -174,8 +174,9 @@ export const portfolioItems: PortfolioItem[] = [
     group: "Tax Preparation",
     category: "US Tax Preparation Training",
     description:
-      "Mock individual tax return prepared during training, applying IRS rules and best practices under professional guidance.",
+      "Two shareholder Form 1040s built from the Seabreeze K-1s in ProConnect and Drake, with Schedule E, Form 7203 basis, and the QBI deduction. Video walkthroughs and masked PDFs.",
     href: "/portfolio/form-1040",
+    hasVideo: true,
   },
   {
     slug: "form-1065",
@@ -192,8 +193,9 @@ export const portfolioItems: PortfolioItem[] = [
     group: "Tax Preparation",
     category: "US Tax Preparation Training",
     description:
-      "Mock S-corporation return prepared as part of the US Business Tax Preparation training curriculum.",
+      "A full S-corporation case: Excel workpaper, adjusting entries, and a Form 1120-S in both ProConnect and Drake, tied out to two shareholder returns. 7 video walkthroughs plus downloads.",
     href: "/portfolio/form-1120s",
+    hasVideo: true,
   },
 ];
 
@@ -387,7 +389,129 @@ export const faqs = [
 // changes required.
 export const futureSections = {
   introVideo: { active: false },
-  taxPrepDemos: { active: false }, // US tax preparation video demos — coming soon
+  taxPrepDemos: { active: true }, // US tax preparation video demos — live (Seabreeze case)
   testimonials: { active: false },
   additionalCertifications: { active: false },
 };
+
+
+// ---------------------------------------------------------------------------
+// Seabreeze Creative Studio LLC — connected mock tax case (fictional clients)
+// One workpaper -> Form 1120-S -> two shareholder 1040s, in ProConnect and Drake.
+// ---------------------------------------------------------------------------
+export type SeabreezeVideo = {
+  n: number;
+  title: string;
+  short: string;
+  software: string;
+  youtubeId: string;
+  description: string;
+  group: "workpaper" | "1120-S" | "1040" | "overview";
+};
+
+export const seabreezeVideos: SeabreezeVideo[] = [
+  {
+    n: 1,
+    title: "Workpaper and Adjusting Entries",
+    short: "Workpaper",
+    software: "Excel",
+    youtubeId: "djDMqemop1g",
+    group: "workpaper",
+    description:
+      "The Excel workpaper that feeds every return: trial balance, adjusting entries, 100% special depreciation, nondeductible meals, W-2 officer wages, and shareholder basis.",
+  },
+  {
+    n: 2,
+    title: "Form 1120-S in ProConnect",
+    short: "1120-S · ProConnect",
+    software: "Intuit ProConnect Tax",
+    youtubeId: "AbCaqycOf7A",
+    group: "1120-S",
+    description:
+      "Keying the workpaper amounts into ProConnect: income and deductions, Form 4562, Schedules K, L, M-1 and M-2, and the Schedule K-1s.",
+  },
+  {
+    n: 3,
+    title: "Ethan Mitchell 1040 in ProConnect",
+    short: "1040 · Ethan · ProConnect",
+    software: "Intuit ProConnect Tax",
+    youtubeId: "YwAD7RR3O4k",
+    group: "1040",
+    description:
+      "Ethan Mitchell (40% shareholder): K-1 to Schedule E, W-2 wages, Form 7203 basis, and the QBI deduction.",
+  },
+  {
+    n: 4,
+    title: "Madison Parker 1040 in ProConnect",
+    short: "1040 · Madison · ProConnect",
+    software: "Intuit ProConnect Tax",
+    youtubeId: "UjghOcsQ7T4",
+    group: "1040",
+    description:
+      "Madison Parker (60% shareholder): K-1 to Schedule E, Form 7203 basis including her capital contributions, and the QBI deduction.",
+  },
+  {
+    n: 5,
+    title: "Form 1120-S in Drake Tax",
+    short: "1120-S · Drake",
+    software: "Drake Tax",
+    youtubeId: "tkRdC6Zw0HM",
+    group: "1120-S",
+    description:
+      "The same Form 1120-S prepared in Drake from the same workpaper, so the results can be compared with ProConnect.",
+  },
+  {
+    n: 6,
+    title: "Shareholder 1040s in Drake Tax",
+    short: "1040s · Drake",
+    software: "Drake Tax",
+    youtubeId: "QECzfIchvg4",
+    group: "1040",
+    description:
+      "Ethan Mitchell's and Madison Parker's Form 1040s in Drake, flowing from the Form 1120-S Schedule K-1s.",
+  },
+  {
+    n: 7,
+    title: "Overview and Tie-Out",
+    short: "Overview",
+    software: "Workpaper, ProConnect and Drake",
+    youtubeId: "KUMZt_e5Sak",
+    group: "overview",
+    description:
+      "The big picture: how the workpaper, the Form 1120-S, the K-1s, and both shareholder returns tie out across ProConnect and Drake.",
+  },
+];
+
+export type SeabreezeDoc = {
+  label: string;
+  detail: string;
+  href: string;
+  group: "workpaper" | "1120-S" | "1040";
+};
+
+export const seabreezeDocs: SeabreezeDoc[] = [
+  { label: "Excel Workpaper (PDF)", detail: "Trial balance, AJEs, book-to-tax, basis", href: "/documents/tax/Seabreeze_Workpaper.pdf", group: "workpaper" },
+  { label: "Form 1120-S, ProConnect", detail: "Masked PDF", href: "/documents/tax/Seabreeze_1120S_ProConnect_masked.pdf", group: "1120-S" },
+  { label: "Form 1120-S, Drake", detail: "Masked PDF", href: "/documents/tax/Seabreeze_1120S_Drake_masked.pdf", group: "1120-S" },
+  { label: "Ethan Mitchell 1040, ProConnect", detail: "Masked PDF", href: "/documents/tax/Seabreeze_1040_Mitchell_ProConnect_masked.pdf", group: "1040" },
+  { label: "Madison Parker 1040, ProConnect", detail: "Masked PDF", href: "/documents/tax/Seabreeze_1040_Parker_ProConnect_masked.pdf", group: "1040" },
+  { label: "Ethan Mitchell 1040, Drake", detail: "Masked PDF", href: "/documents/tax/Seabreeze_1040_Mitchell_Drake_masked.pdf", group: "1040" },
+  { label: "Madison Parker 1040, Drake", detail: "Masked PDF", href: "/documents/tax/Seabreeze_1040_Parker_Drake_masked.pdf", group: "1040" },
+];
+
+// Tie-out: every figure below appears identically in ProConnect and Drake.
+export const seabreezeTieOut = [
+  { item: "Net income per books (QuickBooks P&L)", ref: "Workpaper, PL tab", value: "$104,763", match: "Workpaper" },
+  { item: "Adjusted book income after AJEs", ref: "Workpaper, Book To Tax", value: "$98,023", match: "Workpaper" },
+  { item: "Ordinary business income", ref: "1120-S line 22 / Sch K line 1", value: "$100,239", match: "ProConnect = Drake" },
+  { item: "Income (loss) reconciliation", ref: "Sch K line 18 / M-1 line 8", value: "$99,553", match: "ProConnect = Drake" },
+  { item: "Total assets, end of year", ref: "Schedule L", value: "$97,003", match: "ProConnect = Drake" },
+  { item: "Retained earnings, end of year", ref: "Sch L line 24 / M-2", value: "$62,023", match: "ProConnect = Drake" },
+  { item: "K-1 ordinary income, Madison Parker (60%)", ref: "K-1 box 1 to 1040 Sch E", value: "$60,143", match: "ProConnect = Drake" },
+  { item: "K-1 ordinary income, Ethan Mitchell (40%)", ref: "K-1 box 1 to 1040 Sch E", value: "$40,096", match: "ProConnect = Drake" },
+];
+
+export const seabreezeReturns = [
+  { name: "Madison Parker", role: "60% shareholder", agi: "$60,181", qbi: "$8,886", taxable: "$35,545", tax: "$4,025" },
+  { name: "Ethan Mitchell", role: "40% shareholder, CEO", agi: "$94,122", qbi: "$8,019", taxable: "$70,353", tax: "$10,397" },
+];
