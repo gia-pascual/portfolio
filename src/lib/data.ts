@@ -128,6 +128,18 @@ export type PortfolioItem = {
   href: string;
   documentHref?: string;
   hasVideo?: boolean;
+  // Optional "case file" flashcard shown on the card in place of the plain
+  // placeholder. Fill these fields in for every new demo and the card builds itself.
+  flash?: FlashCard;
+};
+
+export type FlashCard = {
+  formNo: string; // big watermark, e.g. "1120-S"
+  taxYear: string; // e.g. "2025"
+  status: "live" | "soon";
+  steps: { label: string; done: boolean }[]; // workflow strip
+  proof?: { label: string; value: string }; // headline tie-out figure
+  stats: string; // footer line, e.g. "7 videos · 7 downloads"
 };
 
 export const portfolioItems: PortfolioItem[] = [
@@ -177,6 +189,18 @@ export const portfolioItems: PortfolioItem[] = [
       "Two shareholder Form 1040s built from the Seabreeze K-1s in ProConnect and Drake, with Schedule E, Form 7203 basis, and the QBI deduction. Video walkthroughs and masked PDFs.",
     href: "/portfolio/form-1040",
     hasVideo: true,
+    flash: {
+      formNo: "1040",
+      taxYear: "2025",
+      status: "live",
+      steps: [
+        { label: "Workpaper", done: true },
+        { label: "ProConnect", done: true },
+        { label: "Drake", done: true },
+      ],
+      proof: { label: "AGI", value: "$60,181 · $94,122" },
+      stats: "3 videos · 4 masked PDFs",
+    },
   },
   {
     slug: "form-1065",
@@ -186,6 +210,17 @@ export const portfolioItems: PortfolioItem[] = [
     description:
       "Mock partnership return prepared as part of the US Business Tax Preparation training curriculum.",
     href: "/portfolio/form-1065",
+    flash: {
+      formNo: "1065",
+      taxYear: "2025",
+      status: "soon",
+      steps: [
+        { label: "Workpaper", done: false },
+        { label: "ProConnect", done: false },
+        { label: "Drake", done: false },
+      ],
+      stats: "Videos and PDFs coming soon",
+    },
   },
   {
     slug: "form-1120s",
@@ -196,6 +231,18 @@ export const portfolioItems: PortfolioItem[] = [
       "A full S-corporation case: Excel workpaper, adjusting entries, and a Form 1120-S in both ProConnect and Drake, tied out to two shareholder returns. 7 video walkthroughs plus downloads.",
     href: "/portfolio/form-1120s",
     hasVideo: true,
+    flash: {
+      formNo: "1120-S",
+      taxYear: "2025",
+      status: "live",
+      steps: [
+        { label: "Workpaper", done: true },
+        { label: "ProConnect", done: true },
+        { label: "Drake", done: true },
+      ],
+      proof: { label: "Ordinary income", value: "$100,239" },
+      stats: "7 videos · 7 downloads",
+    },
   },
 ];
 
