@@ -9,7 +9,7 @@ export default function PortfolioCard({ item }: { item: PortfolioItem }) {
       className="card-lift group flex flex-col overflow-hidden border border-stone-200 bg-white"
     >
       <div className="relative aspect-[4/3] w-full overflow-hidden bg-stone-100">
-        {item.image ? (
+        {item.image && !item.flash ? (
           <Image
             src={item.image}
             alt={`${item.title} preview`}
