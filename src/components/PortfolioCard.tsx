@@ -21,6 +21,80 @@ export default function PortfolioCard({ item }: { item: PortfolioItem }) {
             }
             sizes="(min-width: 768px) 33vw, 100vw"
           />
+        ) : item.flash ? (
+          <div className="relative flex h-full w-full flex-col justify-between overflow-hidden bg-navy-950 p-5">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 opacity-[0.07]"
+              style={{
+                backgroundImage:
+                  "linear-gradient(#E6D6AB 1px, transparent 1px), linear-gradient(90deg, #E6D6AB 1px, transparent 1px)",
+                backgroundSize: "22px 22px",
+              }}
+            />
+            <div className="absolute inset-x-0 top-0 h-0.5 bg-gradient-to-r from-gold-600 via-gold-300 to-gold-600" />
+            <div className="relative flex items-start justify-between">
+              <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-gold-300">
+                {item.group}
+              </span>
+              <span
+                className={
+                  item.flash.status === "live"
+                    ? "flex items-center gap-1.5 border border-gold-400/60 px-2 py-0.5 font-mono text-[9px] uppercase tracking-widest text-gold-300"
+                    : "border border-paper-50/25 px-2 py-0.5 font-mono text-[9px] uppercase tracking-widest text-paper-50/50"
+                }
+              >
+                {item.flash.status === "live" && (
+                  <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-gold-400" />
+                )}
+                {item.flash.status === "live" ? "Live" : "Coming soon"}
+              </span>
+            </div>
+            <div className="relative">
+              <div className="flex items-end gap-3">
+                <span
+                  className={
+                    "font-display text-6xl leading-none tracking-tight transition-transform duration-300 group-hover:scale-105 " +
+                    (item.flash.status === "live" ? "text-gold-400" : "text-gold-400/40")
+                  }
+                >
+                  {item.flash.formNo}
+                </span>
+                <span className="pb-1 font-mono text-[10px] uppercase tracking-wider text-paper-50/55">
+                  Tax Year {item.flash.taxYear}
+                </span>
+              </div>
+              <div className="mt-3 flex flex-wrap items-center gap-x-1.5 gap-y-1 font-mono text-[10px] uppercase tracking-wider">
+                {item.flash.steps.map((st, i) => (
+                  <span key={st.label} className="flex items-center gap-1.5">
+                    {i > 0 && <span className="text-paper-50/30">→</span>}
+                    <span className={st.done ? "text-paper-50" : "text-paper-50/40"}>
+                      {st.done ? "✓ " : ""}
+                      {st.label}
+                    </span>
+                  </span>
+                ))}
+              </div>
+            </div>
+            <div className="relative">
+              <div className="h-px w-full bg-gold-400/30" />
+              {item.flash.proof && (
+                <p className="mt-2.5 font-mono text-[10px] uppercase tracking-wider text-paper-50/60">
+                  {item.flash.proof.label}{" "}
+                  <span className="text-gold-300">{item.flash.proof.value}</span>{" "}
+                  <span className="text-paper-50/45">✓ ties in both</span>
+                </p>
+              )}
+              <p className="mt-1.5 flex items-center gap-1.5 text-[11px] font-medium text-paper-50">
+                {item.hasVideo && (
+                  <svg viewBox="0 0 24 24" className="h-3 w-3 fill-gold-400">
+                    <path d="M8 5v14l11-7z" />
+                  </svg>
+                )}
+                {item.flash.stats}
+              </p>
+            </div>
+          </div>
         ) : (
           <div className="flex h-full w-full flex-col justify-between bg-navy-950 p-5">
             <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-gold-300">
@@ -38,7 +112,7 @@ export default function PortfolioCard({ item }: { item: PortfolioItem }) {
           </div>
         )}
 
-        {item.hasVideo && (
+        {item.hasVideo && !item.flash && (
           <span className="absolute bottom-2 right-2 flex items-center gap-1.5 bg-navy-950/85 px-2.5 py-1 text-[11px] font-medium text-paper-50">
             <svg viewBox="0 0 24 24" className="h-3 w-3 fill-gold-400">
               <path d="M8 5v14l11-7z" />
