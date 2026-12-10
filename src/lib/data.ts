@@ -136,9 +136,10 @@ export type PortfolioItem = {
 export type FlashCard = {
   formNo: string; // big watermark, e.g. "1120-S"
   taxYear: string; // e.g. "2025"
+  yearLabel?: string; // optional text beside the big number, replaces "Tax Year 2025"
   status: "live" | "soon";
   steps: { label: string; done: boolean }[]; // workflow strip
-  proof?: { label: string; value: string }; // headline tie-out figure
+  proof?: { label: string; value: string; note?: string }; // headline figure; note defaults to "✓ ties in both"
   stats: string; // footer line, e.g. "7 videos · 7 downloads"
 };
 
@@ -155,6 +156,19 @@ export const portfolioItems: PortfolioItem[] = [
     href: "/portfolio/quickbooks-setup",
     documentHref: "/documents/QBO_Bookkeeping_Case_Study.pdf",
     hasVideo: true,
+    flash: {
+      formNo: "QBO",
+      taxYear: "2025",
+      yearLabel: "Bright Path Consulting LLC",
+      status: "live",
+      steps: [
+        { label: "Setup", done: true },
+        { label: "Reconcile", done: true },
+        { label: "Reports", done: true },
+      ],
+      proof: { label: "Reconciliation difference", value: "$0.00", note: "✓ balanced" },
+      stats: "3 videos · PDF case study",
+    },
   },
   {
     slug: "accounts-receivable",

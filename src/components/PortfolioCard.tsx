@@ -60,8 +60,8 @@ export default function PortfolioCard({ item }: { item: PortfolioItem }) {
                 >
                   {item.flash.formNo}
                 </span>
-                <span className="pb-1 font-mono text-[10px] uppercase tracking-wider text-paper-50/55">
-                  Tax Year {item.flash.taxYear}
+                <span className="pb-1 font-mono text-[10px] uppercase leading-snug tracking-wider text-paper-50/55">
+                  {item.flash.yearLabel ?? `Tax Year ${item.flash.taxYear}`}
                 </span>
               </div>
               <div className="mt-3 flex flex-wrap items-center gap-x-1.5 gap-y-1 font-mono text-[10px] uppercase tracking-wider">
@@ -82,7 +82,7 @@ export default function PortfolioCard({ item }: { item: PortfolioItem }) {
                 <p className="mt-2.5 font-mono text-[10px] uppercase tracking-wider text-paper-50/60">
                   {item.flash.proof.label}{" "}
                   <span className="text-gold-300">{item.flash.proof.value}</span>{" "}
-                  <span className="text-paper-50/45">✓ ties in both</span>
+                  <span className="text-paper-50/45">{item.flash.proof.note ?? "✓ ties in both"}</span>
                 </p>
               )}
               <p className="mt-1.5 flex items-center gap-1.5 text-[11px] font-medium text-paper-50">
