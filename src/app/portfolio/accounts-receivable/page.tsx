@@ -34,7 +34,7 @@ const sections = [
   },
   {
     title: "Accounts Receivable Aging Monitoring",
-    body: "Reviewed the A/R Aging Detail report, with customer balances grouped into Current, 1–30, 31–60, 61–90, and Over 90 day periods to flag accounts needing follow-up.",
+    body: "Reviewed the A/R Aging Detail by days past due (Current, 1–30, 31–60, 61–90, Over 90), then turned it into a ranked collection plan with a recommended action for every open invoice.",
   },
 ];
 
@@ -82,6 +82,28 @@ export default function AccountsReceivableCaseStudy() {
                 <p className="mt-3 text-sm leading-relaxed text-ink-500">{section.body}</p>
               </div>
             ))}
+          </div>
+
+          <div className="mt-12 border-t border-stone-200 pt-8">
+            <h2 className="font-display text-xl text-navy-900">Year-end results</h2>
+            <dl className="mt-5 grid grid-cols-2 gap-4 sm:grid-cols-4">
+              {[
+                ["$40,800", "Open A/R, ties to the Balance Sheet"],
+                ["$390,010", "2025 revenue"],
+                ["88.2%", "of A/R past due at year-end"],
+                ["$13,000", "over 90 days past due"],
+              ].map(([v, l]) => (
+                <div key={l} className="border border-stone-200 bg-white p-4 text-center">
+                  <dt className="font-display text-2xl text-navy-900">{v}</dt>
+                  <dd className="mt-1 text-xs text-ink-500">{l}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-5 text-sm leading-relaxed text-ink-500">
+              The review includes customer concentration, a collection plan ranked by risk, and a
+              note flagging a 257-day-old invoice as a bad-debt candidate, with the write-off
+              decision routed to the owner or CPA.
+            </p>
           </div>
 
           <div className="mt-12 border-t border-stone-200 pt-8">

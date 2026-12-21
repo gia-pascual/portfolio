@@ -182,6 +182,19 @@ export const portfolioItems: PortfolioItem[] = [
     imageFit: "contain",
     href: "/portfolio/accounts-receivable",
     documentHref: "/documents/Accounts_Receivable_Case_Study.pdf",
+    flash: {
+      formNo: "A/R",
+      taxYear: "2025",
+      yearLabel: "Bright Path Consulting LLC",
+      status: "live",
+      steps: [
+        { label: "Invoice", done: true },
+        { label: "Collect", done: true },
+        { label: "Aging", done: true },
+      ],
+      proof: { label: "A/R ties to Balance Sheet", value: "$40,800", note: "✓ tied out" },
+      stats: "Aging · collection plan · PDF",
+    },
   },
   {
     slug: "accounts-payable",
@@ -194,6 +207,19 @@ export const portfolioItems: PortfolioItem[] = [
     imageFit: "contain",
     href: "/portfolio/accounts-payable",
     documentHref: "/documents/Accounts_Payable_Case_Study.pdf",
+    flash: {
+      formNo: "A/P",
+      taxYear: "2025",
+      yearLabel: "Bright Path Consulting LLC",
+      status: "live",
+      steps: [
+        { label: "Bills", done: true },
+        { label: "Pay", done: true },
+        { label: "Aging", done: true },
+      ],
+      proof: { label: "A/P ties to Balance Sheet", value: "$4,779", note: "✓ tied out" },
+      stats: "Aging · payment plan · PDF",
+    },
   },
   {
     slug: "form-1040",

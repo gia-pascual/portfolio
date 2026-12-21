@@ -35,7 +35,7 @@ const sections = [
   },
   {
     title: "Accounts Payable Aging Monitoring",
-    body: "Reviewed the A/P Aging report to monitor outstanding vendor balances by age, supporting better payment planning and cash flow management.",
+    body: "Reviewed the A/P Aging by days past due and turned it into a payment schedule ranked by urgency, flagging two February bills still open after 300 days for vendor-statement reconciliation.",
   },
 ];
 
@@ -84,6 +84,27 @@ export default function AccountsPayableCaseStudy() {
                 <p className="mt-3 text-sm leading-relaxed text-ink-500">{section.body}</p>
               </div>
             ))}
+          </div>
+
+          <div className="mt-12 border-t border-stone-200 pt-8">
+            <h2 className="font-display text-xl text-navy-900">Year-end results</h2>
+            <dl className="mt-5 grid grid-cols-2 gap-4 sm:grid-cols-4">
+              {[
+                ["$4,779", "Open A/P, ties to the Balance Sheet"],
+                ["7 bills", "across 3 vendors"],
+                ["$2,320", "not yet due at year-end"],
+                ["$419", "over 90 days past due"],
+              ].map(([v, l]) => (
+                <div key={l} className="border border-stone-200 bg-white p-4 text-center">
+                  <dt className="font-display text-2xl text-navy-900">{v}</dt>
+                  <dd className="mt-1 text-xs text-ink-500">{l}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-5 text-sm leading-relaxed text-ink-500">
+              The review also covers vendor concentration, unassigned vendor spend, and a 1099-NEC
+              check for contractor payments, with reporting decisions confirmed by the CPA.
+            </p>
           </div>
 
           <div className="mt-12 border-t border-stone-200 pt-8">
