@@ -3,9 +3,9 @@
 
 export const site = {
   name: "Gianni Pascual",
-  title: "Virtual Bookkeeper | QuickBooks Online ProAdvisor | US Tax Support Specialist",
+  title: "Remote Bookkeeper | QuickBooks Online ProAdvisor | US Tax Preparation Support",
   headline:
-    "Helping accounting firms and businesses maintain organized financial records while supporting US bookkeeping and tax preparation workflows.",
+    "I help CPA and accounting firms keep the books clean and get returns prepared for review. Every skill on this site is backed by a full demo video you can watch, with the workpaper and masked returns to download.",
   email: "giannilycapascual@gmail.com",
   linkedin:
     "https://www.linkedin.com/in/giannilycapascual-bookkeeper-quickbooks-qbo-xero/",
@@ -82,11 +82,12 @@ export const services: Service[] = [
     code: "06",
     title: "US Tax Support",
     summary:
-      "Supporting tax preparation workflows under professional guidance — organizing the data so preparation runs smoothly.",
+      "Preparing returns for CPA review in ProConnect and Drake, and organizing the data behind them. Shown on video, not just listed.",
     items: [
-      "Support for tax preparation workflows",
-      "Tax data organization",
-      "Preparation support for Form 1040, 1065, and 1120-S",
+      "Entering Form 1040, 1065, and 1120-S data for preparer review",
+      "Excel workpapers, adjusting entries, and book-to-tax reconciliation",
+      "K-1 flow-through to partner and shareholder 1040s",
+      "Two-program tie-out and review notes for the client",
     ],
   },
 ];
@@ -683,4 +684,103 @@ export const pacificRidgeTieOut = [
 export const pacificRidgeReturns = [
   { name: "Mateo Alvarez", role: "60% partner, full time", agi: "$63,929", qbi: "$3,468", taxable: "$44,711", tax: "$16,300" },
   { name: "Hannah Brooks", role: "40% partner, part time", agi: "$35,637", qbi: "$2,660", taxable: "$17,227", tax: "$7,242" },
+];
+
+
+// ---------------------------------------------------------------------------
+// Home-page positioning: what firms can see, what I can take on, how I work.
+// ---------------------------------------------------------------------------
+export type StackItem = { name: string; note: string; status: "demo" | "experience" | "next" };
+
+export const softwareStack: StackItem[] = [
+  { name: "QuickBooks Online", note: "ProAdvisor · 3 demo videos", status: "demo" },
+  { name: "Intuit ProConnect Tax", note: "1120-S, 1065, 1040 returns on video", status: "demo" },
+  { name: "Drake Tax", note: "1120-S, 1065, 1040 returns on video", status: "demo" },
+  { name: "Excel workpapers", note: "AJEs, book-to-tax, basis, tie-outs", status: "demo" },
+  { name: "CCH Axcess Tax", note: "Internship, under supervision", status: "experience" },
+  { name: "Dynamics 365 Business Central", note: "Prior corporate role", status: "experience" },
+  { name: "Xero", note: "Advisor certified · demos coming", status: "next" },
+];
+
+export type Showcase = {
+  title: string;
+  kicker: string;
+  summary: string;
+  proves: string[];
+  href: string;
+  cta: string;
+  stat: string;
+};
+
+export const showcases: Showcase[] = [
+  {
+    kicker: "S corporation",
+    title: "Form 1120-S to two shareholder 1040s",
+    summary:
+      "Seabreeze Creative Studio LLC: workpaper, adjusting entries, the 1120-S in ProConnect and Drake, then both shareholders' returns.",
+    proves: [
+      "Depreciation, nondeductible meals, W-2 officer wages",
+      "Shareholder basis and Form 7203",
+      "Same numbers in two programs",
+    ],
+    href: "/portfolio/form-1120s",
+    cta: "Watch the 7 videos",
+    stat: "7 videos · 7 downloads",
+  },
+  {
+    kicker: "Partnership",
+    title: "Form 1065 to two partner 1040s",
+    summary:
+      "Pacific Ridge Landscaping LLC: fixing the books first, then the 1065 in both programs and each partner's 1040, tied out line by line.",
+    proves: [
+      "Guaranteed payments and partner vs. employee payroll",
+      "Self-employed health insurance, SE tax, and QBI at the partner level",
+      "Errors found by comparing two programs, then corrected",
+    ],
+    href: "/portfolio/form-1065",
+    cta: "Watch the 7 videos",
+    stat: "7 videos · 7 downloads",
+  },
+  {
+    kicker: "Bookkeeping",
+    title: "QuickBooks Online, start to finish",
+    summary:
+      "Company setup, invoicing and bills, A/R and A/P, bank reconciliation, month-end close, and financial statements.",
+    proves: [
+      "Clean Chart of Accounts and workflow",
+      "Reconciliation and month-end close",
+      "Reports a firm can review",
+    ],
+    href: "/portfolio#bookkeeping",
+    cta: "See the bookkeeping cases",
+    stat: "3 videos · A/R and A/P cases",
+  },
+];
+
+export const offerings = [
+  {
+    title: "For bookkeeping clients",
+    items: [
+      "Catch-up and clean-up of QuickBooks Online files",
+      "Monthly bank and credit card reconciliation",
+      "A/R and A/P: invoicing, bills, aging follow-up",
+      "Month-end close and report packages for review",
+    ],
+  },
+  {
+    title: "For tax season",
+    items: [
+      "Organizing client documents and building the workpaper",
+      "Entering 1040, 1065, and 1120-S returns in ProConnect or Drake",
+      "K-1 and basis schedules, depreciation, M-1 and Schedule L",
+      "Tie-out and a short list of open points for the preparer",
+    ],
+  },
+];
+
+export const howIWork = [
+  { n: "01", title: "Intake", text: "Collect source documents and the prior-year return, and list the open questions before touching a number." },
+  { n: "02", title: "Workpaper", text: "Book the adjusting entries and reconcile books to tax in Excel, so every figure has a trail." },
+  { n: "03", title: "Prepare", text: "Enter the return in your software and carry K-1 data through to each owner's 1040." },
+  { n: "04", title: "Tie out", text: "Compare the return to the workpaper, fix differences, and hand over review notes for the CPA." },
 ];
