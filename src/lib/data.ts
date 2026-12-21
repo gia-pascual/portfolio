@@ -222,18 +222,20 @@ export const portfolioItems: PortfolioItem[] = [
     group: "Tax Preparation",
     category: "US Tax Preparation Training",
     description:
-      "Mock partnership return prepared as part of the US Business Tax Preparation training curriculum.",
+      "A partnership case: Excel workpaper and adjusting entries, a Form 1065 in ProConnect and Drake, tied out to two partner 1040s. 7 video walkthroughs plus downloads.",
     href: "/portfolio/form-1065",
+    hasVideo: true,
     flash: {
       formNo: "1065",
       taxYear: "2025",
-      status: "soon",
+      status: "live",
       steps: [
-        { label: "Workpaper", done: false },
-        { label: "ProConnect", done: false },
-        { label: "Drake", done: false },
+        { label: "Workpaper", done: true },
+        { label: "ProConnect", done: true },
+        { label: "Drake", done: true },
       ],
-      stats: "Videos and PDFs coming soon",
+      proof: { label: "Ordinary income", value: "$35,774" },
+      stats: "7 videos · 7 downloads",
     },
   },
   {
@@ -467,7 +469,7 @@ export type SeabreezeVideo = {
   software: string;
   youtubeId: string;
   description: string;
-  group: "workpaper" | "1120-S" | "1040" | "overview";
+  group: "workpaper" | "1120-S" | "1040" | "1065" | "overview";
 };
 
 export const seabreezeVideos: SeabreezeVideo[] = [
@@ -547,7 +549,7 @@ export type SeabreezeDoc = {
   label: string;
   detail: string;
   href: string;
-  group: "workpaper" | "1120-S" | "1040";
+  group: "workpaper" | "1120-S" | "1040" | "1065";
 };
 
 export const seabreezeDocs: SeabreezeDoc[] = [
@@ -575,4 +577,110 @@ export const seabreezeTieOut = [
 export const seabreezeReturns = [
   { name: "Madison Parker", role: "60% shareholder", agi: "$60,181", qbi: "$8,886", taxable: "$35,545", tax: "$4,025" },
   { name: "Ethan Mitchell", role: "40% shareholder, CEO", agi: "$94,122", qbi: "$8,019", taxable: "$70,353", tax: "$10,397" },
+];
+
+
+// ---------------------------------------------------------------------------
+// Pacific Ridge Landscaping LLC — connected mock partnership case (fictional)
+// One workpaper -> Form 1065 -> two partner 1040s, in ProConnect and Drake.
+// ---------------------------------------------------------------------------
+export const pacificRidgeVideos: SeabreezeVideo[] = [
+  {
+    n: 1,
+    title: "From QuickBooks to the Form 1065 Workpaper",
+    short: "Workpaper",
+    software: "Excel",
+    youtubeId: "Bxtiq3GNYco",
+    group: "workpaper",
+    description:
+      "The Excel workpaper that feeds every return: engagement facts, open points, seven adjusting entries (payroll split, guaranteed payments, health insurance, member draws, a nondeductible penalty, a capitalized mower, and depreciation), and the K-1 allocation.",
+  },
+  {
+    n: 2,
+    title: "Form 1065 in ProConnect",
+    short: "1065 · ProConnect",
+    software: "Intuit ProConnect Tax",
+    youtubeId: "NWtHi_Y1o7Q",
+    group: "1065",
+    description:
+      "Entering the workpaper into ProConnect from page 1 to the K-1s: general information, Schedule B answers, Form 1125-A, deductions, Form 4562, Schedule K, Schedules L, M-1 and M-2.",
+  },
+  {
+    n: 3,
+    title: "Form 1065 in Drake and the Tie-Out",
+    short: "1065 · Drake",
+    software: "Drake Tax",
+    youtubeId: "NjgA9b8M4z8",
+    group: "1065",
+    description:
+      "The same Form 1065 prepared in Drake and compared line by line with ProConnect, including the three errors the comparison caught in my first print and how I corrected them.",
+  },
+  {
+    n: 4,
+    title: "Mateo Alvarez 1040 in ProConnect",
+    short: "1040 · Mateo · ProConnect",
+    software: "Intuit ProConnect Tax",
+    youtubeId: "i9R9SIwM8lc",
+    group: "1040",
+    description:
+      "Mateo Alvarez (60% partner): K-1 to Schedule E, self-employment tax, self-employed health insurance on Form 7206, and the QBI deduction on Form 8995.",
+  },
+  {
+    n: 5,
+    title: "Mateo Alvarez 1040 in Drake and the QBI Fix",
+    short: "1040 · Mateo · Drake",
+    software: "Drake Tax",
+    youtubeId: "6_fb3azC37g",
+    group: "1040",
+    description:
+      "The same 1040 in Drake. Every number matched ProConnect except the QBI deduction; I show the mismatch, the cause (half of the SE tax and the health insurance must be allocated to QBI pro rata), and the fix.",
+  },
+  {
+    n: 6,
+    title: "Hannah Brooks 1040 in ProConnect and Drake",
+    short: "1040 · Hannah",
+    software: "ProConnect and Drake",
+    youtubeId: "M29I0vkbZ_I",
+    group: "1040",
+    description:
+      "Hannah Brooks (40% partner) in both programs: K-1 to Schedule E, guaranteed payments and SE tax, the QBI deduction, and why she has no health insurance deduction.",
+  },
+  {
+    n: 7,
+    title: "Final Review and Tie-Out",
+    short: "Overview",
+    software: "Workpaper, ProConnect and Drake",
+    youtubeId: "n_-hs0dtRCk",
+    group: "overview",
+    description:
+      "The final review: the workpaper, the Form 1065, both K-1s, and both partner returns agree across ProConnect and Drake, plus the list of points I would send the client with the returns.",
+  },
+];
+
+export const pacificRidgeDocs: SeabreezeDoc[] = [
+  { label: "Excel Workpaper (PDF)", detail: "Engagement facts, AJEs, book-to-tax, K-1 allocation, basis", href: "/documents/tax/PacificRidge_Workpaper.pdf", group: "workpaper" },
+  { label: "Form 1065, ProConnect", detail: "Masked PDF", href: "/documents/tax/PacificRidge_1065_ProConnect_masked.pdf", group: "1065" },
+  { label: "Form 1065, Drake", detail: "Masked PDF", href: "/documents/tax/PacificRidge_1065_Drake_masked.pdf", group: "1065" },
+  { label: "Mateo Alvarez 1040, ProConnect", detail: "Masked PDF", href: "/documents/tax/PacificRidge_1040_Alvarez_ProConnect_masked.pdf", group: "1040" },
+  { label: "Mateo Alvarez 1040, Drake", detail: "Masked PDF", href: "/documents/tax/PacificRidge_1040_Alvarez_Drake_masked.pdf", group: "1040" },
+  { label: "Hannah Brooks 1040, ProConnect", detail: "Masked PDF", href: "/documents/tax/PacificRidge_1040_Brooks_ProConnect_masked.pdf", group: "1040" },
+  { label: "Hannah Brooks 1040, Drake", detail: "Masked PDF", href: "/documents/tax/PacificRidge_1040_Brooks_Drake_masked.pdf", group: "1040" },
+];
+
+// Tie-out: every figure below agrees across the workpaper, ProConnect and Drake.
+export const pacificRidgeTieOut = [
+  { item: "Gross receipts / cost of goods sold", ref: "1065 line 1c / Form 1125-A", value: "$310,950 / $76,000", match: "Workpaper = ProConnect = Drake" },
+  { item: "Guaranteed payments to partners", ref: "1065 line 10 / K-1 box 4", value: "$81,600", match: "Workpaper = ProConnect = Drake" },
+  { item: "Ordinary business income", ref: "1065 line 23 / Sch K line 1", value: "$35,774", match: "Workpaper = ProConnect = Drake" },
+  { item: "K-1 ordinary income, Mateo Alvarez (60%)", ref: "K-1 box 1 to 1040 Sch E", value: "$21,464", match: "Workpaper = ProConnect = Drake" },
+  { item: "K-1 ordinary income, Hannah Brooks (40%)", ref: "K-1 box 1 to 1040 Sch E", value: "$14,310", match: "Workpaper = ProConnect = Drake" },
+  { item: "Net earnings from self-employment (Mateo / Hannah)", ref: "K-1 box 14 A", value: "$79,064 / $38,310", match: "Workpaper = ProConnect = Drake" },
+  { item: "Book income per Schedule M-1", ref: "Sch M-1 line 1", value: "$33,589", match: "Workpaper = ProConnect = Drake" },
+  { item: "Total assets, end of year", ref: "Schedule L", value: "$61,479", match: "Workpaper = ProConnect = Drake" },
+  { item: "Ending capital, tax basis (Mateo / Hannah)", ref: "K-1 item L", value: "$36,887 / $24,592", match: "Workpaper = ProConnect = Drake" },
+];
+
+export const pacificRidgeReturns = [
+  { name: "Mateo Alvarez", role: "60% partner, full time", agi: "$63,929", qbi: "$3,468", taxable: "$44,711", tax: "$16,300" },
+  { name: "Hannah Brooks", role: "40% partner, part time", agi: "$35,637", qbi: "$2,660", taxable: "$17,227", tax: "$7,242" },
 ];

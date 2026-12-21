@@ -67,8 +67,8 @@ export default function PortfolioPage() {
               <h2 className="font-display text-display-lg text-paper-50">US Tax Preparation</h2>
               <p className="mt-3 max-w-xl text-sm leading-relaxed text-paper-50/65">
                 Mock returns completed during U.S. tax preparation training, organized by form.
-                The Form 1120-S and Form 1040 cases share one connected example with video
-                walkthroughs; the Form 1065 case is next.
+                The Form 1120-S and Form 1040 cases share one connected example, and the Form 1065
+                case is a second one, each with video walkthroughs and downloads.
               </p>
             </div>
             <span className="font-mono text-xs uppercase tracking-wider text-gold-300">
