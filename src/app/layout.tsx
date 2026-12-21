@@ -33,13 +33,17 @@ export const metadata: Metadata = {
     template: "%s | Gianni Pascual",
   },
   description:
-    "Gianni Pascual is a Virtual Bookkeeper, QuickBooks Online ProAdvisor, and US Tax Support Specialist helping accounting firms and small businesses maintain organized, accurate financial records.",
+    "Gianni Pascual is a remote bookkeeper, QuickBooks Online ProAdvisor, and US tax preparation support specialist. Watch full demo videos of 1120-S, 1065, and 1040 returns prepared in ProConnect and Drake.",
   keywords: [
     "virtual bookkeeper",
     "QuickBooks Online ProAdvisor",
     "US tax support",
     "remote bookkeeping",
-    "Xero advisor",
+    "Xero",
+    "Drake Tax",
+    "ProConnect",
+    "Form 1065",
+    "Form 1120-S",
     "CPA firm support",
     "accounts receivable",
     "accounts payable",
@@ -47,7 +51,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Gianni Pascual | Virtual Bookkeeper & US Tax Support Specialist",
     description:
-      "Remote bookkeeping and US tax preparation support for accounting firms and small businesses.",
+      "Remote bookkeeping and US tax preparation support for accounting firms, shown on video in QuickBooks Online, ProConnect, and Drake.",
     type: "website",
   },
 };
