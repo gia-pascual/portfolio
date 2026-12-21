@@ -354,7 +354,7 @@ export const internshipTimeline: TimelineEntry[] = [
     title: "U.S. Tax Preparation Internship",
     period: "January 2026 – July 2026 · Remote",
     detail:
-      "Prepared individual and business returns (Forms 1040, 1065, 1120, and 1120-S) with supervision and review from senior tax preparers, 27 federal returns in all (12 Form 1040, 9 Form 1120-S, 6 Form 1065). Worked from client source documents to organize tax information and produce supporting schedules and workpapers, using CCH Axcess Tax for client returns. Earned the U.S. Tax Preparation – Internship Program Certificate.",
+      "Prepared individual and business returns (Forms 1040, 1065, 1120, and 1120-S) with supervision and review from senior tax preparers. Worked from client source documents to organize tax information and produce supporting schedules and workpapers, using CCH Axcess Tax for client returns. Earned the U.S. Tax Preparation – Internship Program Certificate.",
   },
   {
     status: "Completed",
