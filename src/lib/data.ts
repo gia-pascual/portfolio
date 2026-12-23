@@ -220,6 +220,30 @@ export const portfolioItems: PortfolioItem[] = [
     },
   },
   {
+    slug: "form-1040-itemized",
+    title: "Form 1040: Itemized Deductions and Credits",
+    group: "Tax Preparation",
+    category: "US Tax Preparation Training",
+    description:
+      "A joint return in Drake Tax with Schedule A, a federal disaster casualty loss, noncash gifts on Form 8283, the child tax credit, and the adoption, education and energy credits. Masked PDF of the federal return.",
+    href: "/portfolio/form-1040-itemized",
+    flash: {
+      formNo: "1040",
+      taxYear: "2025",
+      yearLabel: "Itemized deductions and credits",
+      status: "live",
+      badge: "Drake",
+      steps: [
+        { label: "Organizer", done: true },
+        { label: "Schedule A", done: true },
+        { label: "Credits", done: true },
+        { label: "Drake", done: true },
+      ],
+      proof: { label: "Refund", value: "$23,360", note: "✓ reviewed" },
+      stats: "1 masked return · 27 pages",
+    },
+  },
+  {
     slug: "form-1040-roll-forward",
     title: "Form 1040 Roll-Forward Case",
     group: "Tax Preparation",
@@ -720,8 +744,8 @@ export type StackItem = { name: string; note: string; status: "demo" | "experien
 
 export const softwareStack: StackItem[] = [
   { name: "QuickBooks Online", note: "ProAdvisor · 3 demo videos", status: "demo" },
-  { name: "Intuit ProConnect Tax", note: "1120-S, 1065, 1040 returns on video", status: "demo" },
-  { name: "Drake Tax", note: "1120-S, 1065, 1040 returns on video", status: "demo" },
+  { name: "Intuit ProConnect Tax", note: "1120-S, 1065, 1040 returns · video and masked PDFs", status: "demo" },
+  { name: "Drake Tax", note: "1120-S, 1065, 1040 returns · video and masked PDFs", status: "demo" },
   { name: "Excel workpapers", note: "AJEs, book-to-tax, basis, tie-outs", status: "demo" },
   { name: "CCH Axcess Tax", note: "Internship tax season · real client work, so not shown", status: "experience" },
   { name: "Dynamics 365 Business Central", note: "Prior corporate role", status: "experience" },
@@ -766,6 +790,20 @@ export const showcases: Showcase[] = [
     href: "/portfolio/form-1065",
     cta: "Watch the 7 videos",
     stat: "7 videos · 7 downloads",
+  },
+  {
+    kicker: "Individual returns",
+    title: "Two Form 1040 cases beyond the K-1s",
+    summary:
+      "A repeat client rolled forward from 2024 to 2025 in ProConnect, and a joint return in Drake with itemized deductions and a stack of credits.",
+    proves: [
+      "Roll-forward checks and a capital loss carryover that ties across years",
+      "Schedule A, Form 8283, the SALT cap, and a casualty loss that floors to zero",
+      "Child, adoption, education and energy credits",
+    ],
+    href: "/portfolio/form-1040-itemized",
+    cta: "See the itemized return",
+    stat: "2 cases · 3 masked returns · review sheet",
   },
   {
     kicker: "Bookkeeping",
@@ -827,4 +865,33 @@ export const rollForwardResults = [
   { item: "Child tax credit", y24: "$2,000", y25: "$2,200" },
   { item: "Total tax", y24: "$2,238", y25: "$2,245" },
   { item: "Refund", y24: "$3,062", y25: "$3,355" },
+];
+
+// Form 1040 with itemized deductions and credits (fictional taxpayers, Drake).
+export const itemizedDocs: SeabreezeDoc[] = [
+  { label: "2025 Form 1040, Drake (federal)", detail: "Masked PDF, 27 pages", href: "/documents/tax/Hollingsworth_1040_Drake_masked.pdf", group: "1040" },
+];
+
+export const itemizedScheduleA = [
+  { item: "Medical and dental, after the 7.5% of AGI floor", amount: "$2,443" },
+  { item: "State and local taxes (under the $40,000 cap)", amount: "$21,550" },
+  { item: "Home mortgage interest", amount: "$10,900" },
+  { item: "Investment interest", amount: "$1,480" },
+  { item: "Gifts to charity ($5,200 cash, $2,040 noncash)", amount: "$7,240" },
+  { item: "Flood casualty loss (after the $100 and 10% of AGI floors)", amount: "$0" },
+  { item: "Gambling losses (limited to winnings)", amount: "$2,400" },
+  { item: "Total itemized deductions", amount: "$46,013" },
+];
+
+export const itemizedResults = [
+  { item: "Adjusted gross income", amount: "$156,760" },
+  { item: "Itemized deductions (Schedule A)", amount: "$46,013" },
+  { item: "Car loan interest deduction (Schedule 1-A)", amount: "$1,310" },
+  { item: "Taxable income", amount: "$109,437" },
+  { item: "Tax before credits", amount: "$13,719" },
+  { item: "Total tax after nonrefundable credits", amount: "$0" },
+  { item: "Refundable credits (child, education, adoption)", amount: "$9,400" },
+  { item: "Federal income tax withheld", amount: "$13,960" },
+  { item: "Refund", amount: "$23,360" },
+  { item: "Credit carryforwards to 2026 (adoption and energy)", amount: "$13,485" },
 ];
