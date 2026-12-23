@@ -140,6 +140,7 @@ export type FlashCard = {
   taxYear: string; // e.g. "2025"
   yearLabel?: string; // optional text beside the big number, replaces "Tax Year 2025"
   status: "live" | "soon";
+  badge?: string; // optional text for the corner tag, replaces "Live" / "Coming soon"
   steps: { label: string; done: boolean }[]; // workflow strip
   proof?: { label: string; value: string; note?: string }; // headline figure; note defaults to "✓ ties in both"
   stats: string; // footer line, e.g. "7 videos · 7 downloads"
@@ -226,6 +227,21 @@ export const portfolioItems: PortfolioItem[] = [
     description:
       "A repeat-client case: the 2024 return rolled forward into 2025 in ProConnect, with a capital loss carryover, head of household and the child tax credit. Masked PDFs and a one-page review sheet. Drake version coming.",
     href: "/portfolio/form-1040-roll-forward",
+    flash: {
+      formNo: "1040",
+      taxYear: "2025",
+      yearLabel: "Roll-forward 2024 to 2025",
+      status: "live",
+      badge: "ProConnect",
+      steps: [
+        { label: "2024 return", done: true },
+        { label: "Roll forward", done: true },
+        { label: "ProConnect", done: true },
+        { label: "Drake", done: false },
+      ],
+      proof: { label: "Loss carryover to 2026", value: "$1,050", note: "✓ ties" },
+      stats: "2 masked returns · review sheet",
+    },
   },
   {
     slug: "form-1065",

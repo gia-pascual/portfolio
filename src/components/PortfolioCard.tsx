@@ -44,10 +44,10 @@ export default function PortfolioCard({ item }: { item: PortfolioItem }) {
                     : "border border-paper-50/25 px-2 py-0.5 font-mono text-[9px] uppercase tracking-widest text-paper-50/50"
                 }
               >
-                {item.flash.status === "live" && (
+                {item.flash.status === "live" && !item.flash.badge && (
                   <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-gold-400" />
                 )}
-                {item.flash.status === "live" ? "Live" : "Coming soon"}
+                {item.flash.badge ?? (item.flash.status === "live" ? "Live" : "Coming soon")}
               </span>
             </div>
             <div className="relative">
