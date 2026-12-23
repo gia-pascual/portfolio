@@ -15,6 +15,12 @@ export const metadata: Metadata = {
   title: "Form 1065 Case Study: Pacific Ridge Landscaping LLC",
   description:
     "A connected mock partnership case: Excel workpaper and adjusting entries, a Form 1065 in ProConnect and Drake, and two partner 1040s, with 7 video walkthroughs and masked PDFs.",
+  openGraph: {
+    title: "Form 1065 Case Study: Pacific Ridge Landscaping LLC",
+    description:
+      "A connected mock partnership case: Excel workpaper and adjusting entries, a Form 1065 in ProConnect and Drake, and two partner 1040s, with 7 video walkthroughs and masked PDFs.",
+    images: [{ url: "/og/og-1065.png", width: 1200, height: 630 }],
+  },
 };
 
 const steps = [

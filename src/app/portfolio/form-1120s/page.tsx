@@ -16,6 +16,12 @@ export const metadata: Metadata = {
   title: "Form 1120-S Case Study: Seabreeze Creative Studio LLC",
   description:
     "A connected mock tax case: Excel workpaper and adjusting entries, a Form 1120-S in ProConnect and Drake, and two shareholder 1040s, with 7 video walkthroughs and masked PDFs.",
+  openGraph: {
+    title: "Form 1120-S Case Study: Seabreeze Creative Studio LLC",
+    description:
+      "A connected mock tax case: Excel workpaper and adjusting entries, a Form 1120-S in ProConnect and Drake, and two shareholder 1040s, with 7 video walkthroughs and masked PDFs.",
+    images: [{ url: "/og/og-1120s.png", width: 1200, height: 630 }],
+  },
 };
 
 const steps = [
