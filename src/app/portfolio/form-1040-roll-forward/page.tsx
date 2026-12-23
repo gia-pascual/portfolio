@@ -9,6 +9,12 @@ export const metadata: Metadata = {
   title: "Form 1040 Roll-Forward Case: 2024 to 2025",
   description:
     "A mock repeat-client Form 1040 rolled forward from 2024 to 2025 in ProConnect: capital loss carryover, head of household, and the child tax credit. Masked PDFs and a one-page review sheet.",
+  openGraph: {
+    title: "Form 1040 Roll-Forward Case: 2024 to 2025",
+    description:
+      "A mock repeat-client Form 1040 rolled forward from 2024 to 2025 in ProConnect: capital loss carryover, head of household, and the child tax credit. Masked PDFs and a one-page review sheet.",
+    images: [{ url: "/og/og-1040-rollforward.png", width: 1200, height: 630 }],
+  },
 };
 
 const covered = [
