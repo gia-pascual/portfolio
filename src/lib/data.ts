@@ -219,6 +219,15 @@ export const portfolioItems: PortfolioItem[] = [
     },
   },
   {
+    slug: "form-1040-roll-forward",
+    title: "Form 1040 Roll-Forward Case",
+    group: "Tax Preparation",
+    category: "US Tax Preparation Training",
+    description:
+      "A repeat-client case: the 2024 return rolled forward into 2025 in ProConnect, with a capital loss carryover, head of household and the child tax credit. Masked PDFs and a one-page review sheet. Drake version coming.",
+    href: "/portfolio/form-1040-roll-forward",
+  },
+  {
     slug: "form-1065",
     title: "Form 1065 Case Study",
     group: "Tax Preparation",
@@ -784,4 +793,22 @@ export const howIWork = [
   { n: "02", title: "Workpaper", text: "Book the adjusting entries and reconcile books to tax in Excel, so every figure has a trail." },
   { n: "03", title: "Prepare", text: "Enter the return in your software and carry K-1 data through to each owner's 1040." },
   { n: "04", title: "Tie out", text: "Compare the return to the workpaper, fix differences, and hand over review notes for the CPA." },
+];
+
+// Form 1040 roll-forward case (fictional taxpayer, ProConnect; Drake to follow).
+export const rollForwardDocs: SeabreezeDoc[] = [
+  { label: "2025 Form 1040, ProConnect", detail: "Masked PDF", href: "/documents/tax/Farrow_2025_Tax_Return_ProConnect_masked.pdf", group: "1040" },
+  { label: "2024 Form 1040, ProConnect", detail: "Masked PDF (corrected)", href: "/documents/tax/Farrow_2024_Tax_Return_ProConnect_masked.pdf", group: "1040" },
+  { label: "Roll-Forward Review Sheet", detail: "One page, PDF", href: "/documents/tax/Farrow_Roll_Forward_Review_Sheet.pdf", group: "1040" },
+  { label: "Roll-Forward Review Sheet", detail: "Excel workbook", href: "/documents/tax/Farrow_Roll_Forward_Review_Sheet.xlsx", group: "1040" },
+];
+
+export const rollForwardResults = [
+  { item: "Wages (W-2 box 1)", y24: "$62,750", y25: "$66,200" },
+  { item: "Adjusted gross income", y24: "$59,990", y25: "$63,510" },
+  { item: "Standard deduction (head of household)", y24: "$21,900", y25: "$23,625" },
+  { item: "Taxable income", y24: "$38,090", y25: "$39,885" },
+  { item: "Child tax credit", y24: "$2,000", y25: "$2,200" },
+  { item: "Total tax", y24: "$2,238", y25: "$2,245" },
+  { item: "Refund", y24: "$3,062", y25: "$3,355" },
 ];

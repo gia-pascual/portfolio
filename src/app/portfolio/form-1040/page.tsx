@@ -109,6 +109,9 @@ export default function Form1040CaseStudy() {
             <Button href="/portfolio/form-1120s" variant="ghost">
               See the full Form 1120-S case
             </Button>
+            <Button href="/portfolio/form-1040-roll-forward" variant="ghost">
+              See the 2024 to 2025 roll-forward case
+            </Button>
           </div>
         </Container>
       </section>
