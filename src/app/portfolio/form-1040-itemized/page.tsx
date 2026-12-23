@@ -9,6 +9,12 @@ export const metadata: Metadata = {
   title: "Form 1040 Case: Itemized Deductions and Credits",
   description:
     "A mock joint Form 1040 prepared in Drake Tax: Schedule A, a federal disaster casualty loss, noncash gifts on Form 8283, the child tax credit, and the adoption, education and energy credits. Masked federal return.",
+  openGraph: {
+    title: "Form 1040 Case: Itemized Deductions and Credits",
+    description:
+      "A mock joint Form 1040 prepared in Drake Tax: Schedule A, a federal disaster casualty loss, noncash gifts on Form 8283, and the adoption, education and energy credits. Masked federal return.",
+    images: [{ url: "/og/og-1040-itemized.png", width: 1200, height: 630 }],
+  },
 };
 
 const covered = [
