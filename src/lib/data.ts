@@ -10,6 +10,7 @@ export const site = {
   linkedin:
     "https://www.linkedin.com/in/giannilycapascual-bookkeeper-quickbooks-qbo-xero/",
   calendly: "https://calendly.com/giannilpascual",
+  phone: "+63 956 973 0018",
   location: "Pampanga, Philippines · Remote, U.S. hours (EST/CST)",
  resumeHref: "/resume/Gianni_Pascual_Bookkeeper_Tax_Preparer.pdf",
 };

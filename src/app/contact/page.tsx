@@ -50,6 +50,14 @@ export default function ContactPage() {
                   </dd>
                 </div>
                 <div>
+                  <dt className="font-mono text-xs uppercase tracking-wider text-gold-600">Phone</dt>
+                  <dd className="mt-1">
+                    <a href={`tel:${site.phone.replace(/\s/g, "")}`} className="text-sm text-navy-900 hover:text-gold-600">
+                      {site.phone}
+                    </a>
+                  </dd>
+                </div>
+                <div>
                   <dt className="font-mono text-xs uppercase tracking-wider text-gold-600">LinkedIn</dt>
                   <dd className="mt-1">
                     <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="text-sm text-navy-900 hover:text-gold-600">

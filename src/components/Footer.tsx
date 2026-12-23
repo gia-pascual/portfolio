@@ -18,6 +18,9 @@ export default function Footer() {
             <a href={`mailto:${site.email}`} className="hover:text-gold-300">
               {site.email}
             </a>
+            <a href={`tel:${site.phone.replace(/\s/g, "")}`} className="hover:text-gold-300">
+              {site.phone}
+            </a>
             <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-gold-300">
               LinkedIn Profile
             </a>
