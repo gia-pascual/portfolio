@@ -390,7 +390,7 @@ export type TimelineEntry = {
 };
 
 // Listed in order of start date. Update `status` and add the certificate to
-// `certifications` once the Aug–Nov 2026 program certificate is received.
+// `certifications` once the Aug–Nov 2026 program certificate is issued.
 export const internshipTimeline: TimelineEntry[] = [
   {
     status: "Completed",
@@ -414,11 +414,11 @@ export const internshipTimeline: TimelineEntry[] = [
       "Case-study-based QuickBooks Online training covering the whole bookkeeping cycle: company setup, Chart of Accounts, customer and vendor records, invoicing and billing, A/R and A/P monitoring, bank reconciliation, and financial reporting. Earned the U.S. Bookkeeping & QBO Training Program Certificate.",
   },
   {
-    status: "In Progress",
+    status: "Completed",
     title: "Advanced U.S. Tax Preparation Training",
     period: "August 2026 – November 2026 · Remote",
     detail:
-      "Intensive practical training across individual and business taxation (Forms 1040, 1065, 1120, and 1120-S), using simulated taxpayer cases to build supporting schedules and tax workpapers. Deepening knowledge of basis, depreciation, and federal and state tax concepts, with a focus on accuracy and documentation. Certificate to follow on completion.",
+      "Intensive practical training across individual and business taxation (Forms 1040, 1065, 1120, and 1120-S), using simulated taxpayer cases to build supporting schedules and tax workpapers. Strengthened knowledge of basis, depreciation, and federal and state tax concepts, with a focus on accuracy and documentation. Completed in November 2026; the certificate of completion has not been issued yet.",
   },
 ];
 
