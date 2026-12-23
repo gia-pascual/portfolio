@@ -18,11 +18,12 @@ import {
   pacificRidgeVideos,
   seabreezeDocs,
   pacificRidgeDocs,
+  rollForwardDocs,
 } from "@/lib/data";
 
 export default function Home() {
   const totalVideos = qboVideoDemos.length + seabreezeVideos.length + pacificRidgeVideos.length;
-  const totalDownloads = seabreezeDocs.length + pacificRidgeDocs.length;
+  const totalDownloads = seabreezeDocs.length + pacificRidgeDocs.length + rollForwardDocs.length;
   const proof = [
     { value: String(totalVideos), label: "Demo videos you can watch" },
     { value: "2", label: "Full tax cases, 1120-S and 1065" },
