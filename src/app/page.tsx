@@ -27,7 +27,7 @@ export default function Home() {
   const proof = [
     { value: String(totalVideos), label: "Demo videos you can watch" },
     { value: "2", label: "Full tax cases, 1120-S and 1065" },
-    { value: "2", label: "Tax programs: ProConnect and Drake" },
+    { value: "3", label: "Tax programs: ProConnect, Drake, and CCH Axcess (internship)" },
     { value: String(totalDownloads), label: "Workpapers and masked returns to download" },
   ];
 

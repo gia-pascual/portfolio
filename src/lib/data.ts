@@ -723,7 +723,7 @@ export const softwareStack: StackItem[] = [
   { name: "Intuit ProConnect Tax", note: "1120-S, 1065, 1040 returns on video", status: "demo" },
   { name: "Drake Tax", note: "1120-S, 1065, 1040 returns on video", status: "demo" },
   { name: "Excel workpapers", note: "AJEs, book-to-tax, basis, tie-outs", status: "demo" },
-  { name: "CCH Axcess Tax", note: "Internship, under supervision", status: "experience" },
+  { name: "CCH Axcess Tax", note: "Internship tax season · real client work, so not shown", status: "experience" },
   { name: "Dynamics 365 Business Central", note: "Prior corporate role", status: "experience" },
   { name: "Xero", note: "Advisor certified · demos coming", status: "next" },
 ];
