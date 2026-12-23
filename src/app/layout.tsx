@@ -27,9 +27,9 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://giannipascual.com"),
+  metadataBase: new URL("https://portfolio-phi-taupe-71.vercel.app"),
   title: {
-    default: "Gianni Pascual | Virtual Bookkeeper & US Tax Support Specialist",
+    default: "Gianni Pascual | Remote Bookkeeper & US Tax Preparation Support",
     template: "%s | Gianni Pascual",
   },
   description:
@@ -49,7 +49,8 @@ export const metadata: Metadata = {
     "accounts payable",
   ],
   openGraph: {
-    title: "Gianni Pascual | Virtual Bookkeeper & US Tax Support Specialist",
+    title: "Gianni Pascual | Remote Bookkeeper & US Tax Preparation Support",
+    images: [{ url: "/og/og-home.png", width: 1200, height: 630 }],
     description:
       "Remote bookkeeping and US tax preparation support for accounting firms, shown on video in QuickBooks Online, ProConnect, and Drake.",
     type: "website",

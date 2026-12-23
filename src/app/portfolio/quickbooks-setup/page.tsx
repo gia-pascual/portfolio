@@ -9,6 +9,12 @@ export const metadata: Metadata = {
   title: "QuickBooks Online Company Setup — Case Study",
   description:
     "A complete QuickBooks Online bookkeeping cycle for a sample consulting company: setup, Chart of Accounts, reconciliation, and financial reporting, with video walkthroughs.",
+  openGraph: {
+    title: "QuickBooks Online Company Setup — Case Study",
+    description:
+      "A complete QuickBooks Online bookkeeping cycle for a sample consulting company: setup, Chart of Accounts, reconciliation, and financial reporting, with video walkthroughs.",
+    images: [{ url: "/og/og-qbo.png", width: 1200, height: 630 }],
+  },
 };
 
 const item = portfolioItems.find((p) => p.slug === "quickbooks-setup")!;
