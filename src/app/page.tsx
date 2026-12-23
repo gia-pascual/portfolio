@@ -19,11 +19,12 @@ import {
   seabreezeDocs,
   pacificRidgeDocs,
   rollForwardDocs,
+  itemizedDocs,
 } from "@/lib/data";
 
 export default function Home() {
   const totalVideos = qboVideoDemos.length + seabreezeVideos.length + pacificRidgeVideos.length;
-  const totalDownloads = seabreezeDocs.length + pacificRidgeDocs.length + rollForwardDocs.length;
+  const totalDownloads = seabreezeDocs.length + pacificRidgeDocs.length + rollForwardDocs.length + itemizedDocs.length;
   const proof = [
     { value: String(totalVideos), label: "Demo videos you can watch" },
     { value: "2", label: "Full tax cases, 1120-S and 1065" },
@@ -109,7 +110,7 @@ export default function Home() {
             title="Don't take my word for it. Watch the returns get prepared."
             description="Each case is a complete, fictional client taken from raw books to finished returns, screen-recorded in the same software your firm uses. Use them to check how I navigate the programs, how I document, and how I catch my own mistakes."
           />
-          <div className="mt-12 grid gap-6 lg:grid-cols-3">
+          <div className="mt-12 grid gap-6 lg:grid-cols-2">
             {showcases.map((c) => (
               <div key={c.title} className="card-lift flex h-full flex-col border border-stone-200 bg-white p-7">
                 <span className="font-mono text-[11px] uppercase tracking-wider text-gold-600">{c.kicker}</span>
@@ -250,10 +251,11 @@ export default function Home() {
 
           <div className="mt-10 border border-dashed border-gold-500/60 bg-gold-500/5 p-7">
             <span className="font-mono text-[11px] uppercase tracking-wider text-gold-600">In progress</span>
-            <h3 className="mt-2 font-display text-xl text-navy-900">More returns and Xero demos on the way</h3>
+            <h3 className="mt-2 font-display text-xl text-navy-900">More 1040 walkthroughs and Xero demos on the way</h3>
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-500">
-              New mock returns and a Xero walkthrough series (I am Xero Advisor certified) are being
-              recorded now and will be added to the portfolio as they are finished. If there is a
+              Screen-recorded walkthroughs of the two individual Form 1040 cases and a Xero series (I am
+              Xero Advisor certified) are being recorded now and will be added to the portfolio as
+              they are finished. If there is a
               return type or workflow you want to see, tell me and I will build it next.
             </p>
             <div className="mt-5">

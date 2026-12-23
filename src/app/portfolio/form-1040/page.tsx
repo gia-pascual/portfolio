@@ -112,6 +112,9 @@ export default function Form1040CaseStudy() {
             <Button href="/portfolio/form-1040-roll-forward" variant="ghost">
               See the 2024 to 2025 roll-forward case
             </Button>
+            <Button href="/portfolio/form-1040-itemized" variant="ghost">
+              See the itemized deductions and credits case
+            </Button>
           </div>
         </Container>
       </section>

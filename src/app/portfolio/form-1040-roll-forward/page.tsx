@@ -111,6 +111,9 @@ export default function Form1040RollForwardCase() {
             <Button href="/portfolio/form-1040" variant="ghost">
               See the shareholder Form 1040 case
             </Button>
+            <Button href="/portfolio/form-1040-itemized" variant="ghost">
+              See the itemized deductions and credits case
+            </Button>
           </div>
         </Container>
       </section>
