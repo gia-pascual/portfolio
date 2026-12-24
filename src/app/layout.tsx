@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: "%s | Gianni Pascual",
   },
   description:
-    "Gianni Pascual is a remote bookkeeper, QuickBooks Online ProAdvisor, and US tax preparation support specialist. Watch full demo videos of 1120-S, 1065, and 1040 returns prepared in ProConnect and Drake.",
+    "Gianni Pascual is a remote bookkeeper, QuickBooks Online ProAdvisor, and US tax preparation support specialist. Watch full demo videos of mock 1120-S, 1065, and 1040 returns prepared in ProConnect and Drake.",
   keywords: [
     "virtual bookkeeper",
     "QuickBooks Online ProAdvisor",

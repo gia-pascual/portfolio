@@ -108,7 +108,7 @@ export default function Form1040RollForwardCase() {
 
           <p className="mt-14 border-t border-stone-200 pt-8 text-sm leading-relaxed text-ink-500">
             This is a training exercise built on a fictional taxpayer, not an independently filed
-            return. Actual client tax preparation is performed under professional guidance.
+            return. All tax returns on this site are mock returns.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <Button href="/portfolio#tax-preparation" variant="secondary">

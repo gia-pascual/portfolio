@@ -104,8 +104,8 @@ export default function AboutPage() {
               experience using Microsoft Dynamics 365 Business Central, I combine accounting
               fundamentals with hands-on remote operations experience. I am currently expanding
               into U.S. tax preparation through a structured internship covering individual and
-              business taxation (Forms 1040, 1065, and 1120-S), working in CCH Tax, Drake Tax,
-              and Intuit ProConnect Tax under professional guidance.
+              business taxation (Forms 1040, 1065, and 1120-S), working on mock returns in CCH
+              Tax, Drake Tax, and Intuit ProConnect Tax under professional guidance.
             </p>
             <p>
               My goal is to provide accurate, organized, and reliable accounting support to U.S.
@@ -156,7 +156,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="Training & Internship"
             title="U.S. bookkeeping and tax preparation timeline"
-            description="Structured training and supervised internship work · July 2025 – November 2026"
+            description="Structured training and supervised internship work on mock returns · July 2025 – November 2026"
           />
           <div className="mt-12 max-w-3xl">
             {internshipTimeline.map((entry, index) => (
@@ -175,7 +175,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="Tax Software"
             title="U.S. tax preparation platforms"
-            description="Professional tax software used during training and internship, always under professional guidance."
+            description="Professional tax software used on mock returns during training and internship, always under professional guidance."
           />
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {taxSoftware.map((tool) => (

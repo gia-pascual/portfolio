@@ -27,7 +27,7 @@ export default function Home() {
   const totalDownloads = seabreezeDocs.length + pacificRidgeDocs.length + rollForwardDocs.length + itemizedDocs.length;
   const proof = [
     { value: String(totalVideos), label: "Demo videos you can watch" },
-    { value: "2", label: "Full tax cases, 1120-S and 1065" },
+    { value: "2", label: "Full mock tax cases, 1120-S and 1065" },
     { value: "3", label: "Tax programs: ProConnect, Drake, and CCH Axcess (internship)" },
     { value: String(totalDownloads), label: "Workpapers and masked returns to download" },
   ];
@@ -143,7 +143,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="Software"
             title="Where I already work, and what is coming next"
-            description="Tools shown on video are marked as demos. The rest come from internship and corporate experience."
+            description="Tools shown on video are marked as demos. The rest come from internship training on mock returns and from corporate experience."
           />
           <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {softwareStack.map((t) => (
@@ -172,14 +172,14 @@ export default function Home() {
             <SectionHeading
               eyebrow="About"
               title="Real bookkeeping experience, plus tax preparation you can watch"
-              description="A Management Accounting graduate with hands-on experience in accounting support, QuickBooks Online, and Microsoft Dynamics 365 Business Central, now preparing US returns in ProConnect and Drake with every step on video."
+              description="A Management Accounting graduate with hands-on experience in accounting support, QuickBooks Online, and Microsoft Dynamics 365 Business Central, now preparing mock US returns in ProConnect and Drake with every step on video."
             />
             <div className="flex flex-col justify-between gap-6">
               <p className="text-base leading-relaxed text-ink-500">
                 Every engagement is approached the same way: organize the records first,
-                document the workflow, then support accurate reporting. My tax work is
-                supervised, review-ready support: I prepare and tie out, and your CPA or
-                preparer signs off.
+                document the workflow, then support accurate reporting. My tax work so
+                far is on mock returns, built as review-ready support: I prepare and tie out,
+                and your CPA or preparer signs off.
               </p>
               <Link
                 href="/about"

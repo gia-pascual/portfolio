@@ -203,7 +203,7 @@ export const portfolioItems: PortfolioItem[] = [
     group: "Tax Preparation",
     category: "US Tax Preparation Training",
     description:
-      "Two shareholder Form 1040s built from the Seabreeze K-1s in ProConnect and Drake, with Schedule E, Form 7203 basis, and the QBI deduction. Video walkthroughs and masked PDFs.",
+      "Two mock shareholder Form 1040s built from the Seabreeze K-1s in ProConnect and Drake, with Schedule E, Form 7203 basis, and the QBI deduction. Video walkthroughs and masked PDFs.",
     href: "/portfolio/form-1040",
     hasVideo: true,
     flash: {
@@ -225,7 +225,7 @@ export const portfolioItems: PortfolioItem[] = [
     group: "Tax Preparation",
     category: "US Tax Preparation Training",
     description:
-      "A joint return in Drake Tax with Schedule A, a federal disaster casualty loss, noncash gifts on Form 8283, the child tax credit, and the adoption, education and energy credits. Masked PDF of the federal return.",
+      "A mock joint return in Drake Tax with Schedule A, a federal disaster casualty loss, noncash gifts on Form 8283, the child tax credit, and the adoption, education and energy credits. Masked PDF of the federal return.",
     href: "/portfolio/form-1040-itemized",
     flash: {
       formNo: "1040",
@@ -249,7 +249,7 @@ export const portfolioItems: PortfolioItem[] = [
     group: "Tax Preparation",
     category: "US Tax Preparation Training",
     description:
-      "A repeat-client case: the 2024 return rolled forward into 2025 in ProConnect, with a capital loss carryover, head of household and the child tax credit. Masked PDFs and a one-page review sheet. Drake version coming.",
+      "A mock repeat-client case: the 2024 return rolled forward into 2025 in ProConnect, with a capital loss carryover, head of household and the child tax credit. Masked PDFs and a one-page review sheet. Drake version coming.",
     href: "/portfolio/form-1040-roll-forward",
     flash: {
       formNo: "1040",
@@ -273,7 +273,7 @@ export const portfolioItems: PortfolioItem[] = [
     group: "Tax Preparation",
     category: "US Tax Preparation Training",
     description:
-      "A partnership case: Excel workpaper and adjusting entries, a Form 1065 in ProConnect and Drake, tied out to two partner 1040s. 7 video walkthroughs plus downloads.",
+      "A mock partnership case: Excel workpaper and adjusting entries, a Form 1065 in ProConnect and Drake, tied out to two partner 1040s. 7 video walkthroughs plus downloads.",
     href: "/portfolio/form-1065",
     hasVideo: true,
     flash: {
@@ -295,7 +295,7 @@ export const portfolioItems: PortfolioItem[] = [
     group: "Tax Preparation",
     category: "US Tax Preparation Training",
     description:
-      "A full S-corporation case: Excel workpaper, adjusting entries, and a Form 1120-S in both ProConnect and Drake, tied out to two shareholder returns. 7 video walkthroughs plus downloads.",
+      "A full mock S-corporation case: Excel workpaper, adjusting entries, and a Form 1120-S in both ProConnect and Drake, tied out to two shareholder returns. 7 video walkthroughs plus downloads.",
     href: "/portfolio/form-1120s",
     hasVideo: true,
     flash: {
@@ -404,7 +404,7 @@ export const internshipTimeline: TimelineEntry[] = [
     title: "U.S. Tax Preparation Internship",
     period: "January 2026 – July 2026 · Remote",
     detail:
-      "Prepared individual and business returns (Forms 1040, 1065, 1120, and 1120-S) with supervision and review from senior tax preparers. Worked from client source documents to organize tax information and produce supporting schedules and workpapers, using CCH Axcess Tax for client returns. Earned the U.S. Tax Preparation – Internship Program Certificate.",
+      "Prepared mock individual and business returns (Forms 1040, 1065, 1120, and 1120-S) in CCH Axcess Tax, with supervision and review from senior tax preparers. Worked from mock source documents to organize tax information and produce supporting schedules and workpapers. All returns were for training, not for live clients. Earned the U.S. Tax Preparation – Internship Program Certificate.",
   },
   {
     status: "Completed",
@@ -427,17 +427,17 @@ export const taxSoftware = [
   {
     name: "CCH Tax",
     detail:
-      "Assisting with individual and business return preparation under professional guidance.",
+      "Preparing mock individual and business returns during the internship, reviewed by senior tax preparers.",
   },
   {
     name: "Drake Tax",
     detail:
-      "Preparing Forms 1040, 1065, and 1120-S through training and internship work.",
+      "Preparing mock Forms 1040, 1065, and 1120-S through training and internship work.",
   },
   {
     name: "Intuit ProConnect Tax",
     detail:
-      "Preparing Forms 1040, 1065, and 1120-S through training and internship work.",
+      "Preparing mock Forms 1040, 1065, and 1120-S through training and internship work.",
   },
 ];
 
@@ -479,7 +479,7 @@ export const faqs = [
   {
     question: "What tax software do you use?",
     answer:
-      "Intuit ProConnect Tax, Drake Tax, and CCH Tax, developed through structured US tax preparation training and hands-on internship experience.",
+      "Intuit ProConnect Tax, Drake Tax, and CCH Tax, developed through structured US tax preparation training and a hands-on internship, all on mock returns.",
   },
   {
     question: "Do you work US business hours?",
@@ -747,7 +747,7 @@ export const softwareStack: StackItem[] = [
   { name: "Intuit ProConnect Tax", note: "1120-S, 1065, 1040 returns · video and masked PDFs", status: "demo" },
   { name: "Drake Tax", note: "1120-S, 1065, 1040 returns · video and masked PDFs", status: "demo" },
   { name: "Excel workpapers", note: "AJEs, book-to-tax, basis, tie-outs", status: "demo" },
-  { name: "CCH Axcess Tax", note: "Internship tax season · real client work, so not shown", status: "experience" },
+  { name: "CCH Axcess Tax", note: "Internship training on mock returns · not on video", status: "experience" },
   { name: "Dynamics 365 Business Central", note: "Prior corporate role", status: "experience" },
   { name: "Xero", note: "Advisor certified · demos coming", status: "next" },
 ];
@@ -767,7 +767,7 @@ export const showcases: Showcase[] = [
     kicker: "S corporation",
     title: "Form 1120-S to two shareholder 1040s",
     summary:
-      "Seabreeze Creative Studio LLC: workpaper, adjusting entries, the 1120-S in ProConnect and Drake, then both shareholders' returns.",
+      "Seabreeze Creative Studio LLC, a mock case: workpaper, adjusting entries, the 1120-S in ProConnect and Drake, then both shareholders' returns.",
     proves: [
       "Depreciation, nondeductible meals, W-2 officer wages",
       "Shareholder basis and Form 7203",
@@ -781,7 +781,7 @@ export const showcases: Showcase[] = [
     kicker: "Partnership",
     title: "Form 1065 to two partner 1040s",
     summary:
-      "Pacific Ridge Landscaping LLC: fixing the books first, then the 1065 in both programs and each partner's 1040, tied out line by line.",
+      "Pacific Ridge Landscaping LLC, a mock case: fixing the books first, then the 1065 in both programs and each partner's 1040, tied out line by line.",
     proves: [
       "Guaranteed payments and partner vs. employee payroll",
       "Self-employed health insurance, SE tax, and QBI at the partner level",
@@ -795,7 +795,7 @@ export const showcases: Showcase[] = [
     kicker: "Individual returns",
     title: "Two Form 1040 cases beyond the K-1s",
     summary:
-      "A repeat client rolled forward from 2024 to 2025 in ProConnect, and a joint return in Drake with itemized deductions and a stack of credits.",
+      "A mock repeat client rolled forward from 2024 to 2025 in ProConnect, and a mock joint return in Drake with itemized deductions and a stack of credits.",
     proves: [
       "Roll-forward checks and a capital loss carryover that ties across years",
       "Schedule A, Form 8283, the SALT cap, and a casualty loss that floors to zero",
